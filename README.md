@@ -13,3 +13,5 @@ or a connected device. From the command line:
 ```bash
 ./gradlew assembleDebug
 ```
+
+<!-- updated: 2026-12-24 21:40:47 -->
